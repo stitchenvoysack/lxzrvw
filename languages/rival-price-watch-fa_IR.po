@@ -1,0 +1,760 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Rival Price Watch 0.5.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fa_IR\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: rival-price-watch\n"
+
+msgid "Rival Price Watch"
+msgstr "ردیاب قیمت رقبا"
+
+msgid "Track competitor prices for your WooCommerce products. Add competitor product links, get daily price checks, price history and email alerts when a rival is cheaper."
+msgstr "قیمت رقبا را برای محصولات ووکامرس خود دنبال کنید. لینک همین محصول در سایت رقبا را اضافه کنید تا قیمت‌ها هر روز بررسی شوند، تاریخچه قیمت ذخیره شود و هر وقت رقیبی ارزان‌تر شد ایمیل بگیرید."
+
+msgid "Rival Prices"
+msgstr "قیمت رقبا"
+
+msgid "Open"
+msgstr "باز کردن"
+
+msgid "Remove"
+msgstr "حذف"
+
+msgid "Reading the page…"
+msgstr "در حال خواندن صفحه…"
+
+msgid "The test could not be run. Please try again."
+msgstr "آزمایش انجام نشد. دوباره تلاش کنید."
+
+msgid "Paste a link first."
+msgstr "اول یک لینک وارد کنید."
+
+msgid "Finding your products…"
+msgstr "در حال پیدا کردن محصولات شما…"
+
+#, php-format
+msgid "Checked %1$d of %2$d products. %3$d need attention."
+msgstr "%1$d از %2$d محصول بررسی شد. %3$d مورد نیاز به رسیدگی دارد."
+
+msgid "Done. Loading the results…"
+msgstr "تمام شد. در حال بارگذاری نتیجه‌ها…"
+
+msgid "Stopped."
+msgstr "متوقف شد."
+
+msgid "No published products to check."
+msgstr "محصول منتشرشده‌ای برای بررسی نیست."
+
+msgid "The check could not be run. Please try again."
+msgstr "بررسی انجام نشد. لطفاً دوباره تلاش کنید."
+
+msgid "You are not allowed to do this."
+msgstr "شما اجازه انجام این کار را ندارید."
+
+msgid "This is not a link that can be checked."
+msgstr "این لینک قابل بررسی نیست."
+
+#, php-format
+msgid "Price: %s"
+msgstr "قیمت: %s"
+
+#, php-format
+msgid "In your currency: %s"
+msgstr "به واحد پول شما: %s"
+
+msgid "not stated on the page"
+msgstr "در صفحه نوشته نشده"
+
+msgid "in stock"
+msgstr "موجود"
+
+msgid "unavailable now"
+msgstr "فعلاً موجود نیست"
+
+#, php-format
+msgid "Stock: %s"
+msgstr "موجودی: %s"
+
+#, php-format
+msgid "Product on the page: %s"
+msgstr "محصول در صفحه: %s"
+
+#, php-format
+msgid "Read from: %s"
+msgstr "خوانده‌شده از: %s"
+
+#, php-format
+msgid "This page lists %d offers or versions. Check the selected offer or fill in \"Variant\" to choose one."
+msgstr "این صفحه %d پیشنهاد یا مدل دارد. پیشنهاد انتخاب‌شده را بررسی کنید یا برای انتخاب مدل، خانه «مدل» را پر کنید."
+
+msgid "This page does not describe its versions in a way that can be read, so the variant text could not be checked."
+msgstr "این صفحه مدل‌هایش را به شکلی که قابل خواندن باشد معرفی نکرده، پس متن «مدل» بررسی نشد."
+
+#, php-format
+msgid "The last alert email could not be sent (%s). The alerts are kept and sending will be tried again."
+msgstr "آخرین ایمیل هشدار فرستاده نشد (%s). هشدارها نگه داشته شده‌اند و دوباره برای ارسال تلاش می‌شود."
+
+msgid "Could not download exchange rates."
+msgstr "دریافت نرخ‌های تبدیل ممکن نشد."
+
+msgid "Exchange rates updated."
+msgstr "نرخ‌های تبدیل به‌روز شد."
+
+msgid "Exchange rates saved."
+msgstr "نرخ‌های تبدیل ذخیره شد."
+
+msgid "Checking started. Large catalogues are checked in small batches in the background; refresh this page in a few minutes."
+msgstr "بررسی شروع شد. فروشگاه‌های بزرگ در دسته‌های کوچک و در پس‌زمینه بررسی می‌شوند؛ چند دقیقه دیگر این صفحه را تازه کنید."
+
+msgid "Overview"
+msgstr "نمای کلی"
+
+msgid "Self-check"
+msgstr "بررسی سایت خودم"
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+#, php-format
+msgid "Checking in progress: %d links left."
+msgstr "در حال بررسی: %d لینک مانده است."
+
+#, php-format
+msgid "Next automatic check: %s"
+msgstr "بررسی خودکار بعدی: %s"
+
+msgid "Automatic checks are off."
+msgstr "بررسی خودکار خاموش است."
+
+msgid "Check all now"
+msgstr "بررسی همه، همین حالا"
+
+msgid "Market"
+msgstr "بازار"
+
+msgid "All markets (largest percentage discount first)"
+msgstr "همه بازارها (بیشترین درصد کاهش قیمت در ابتدا)"
+
+msgid "Show all products"
+msgstr "نمایش همه محصولات"
+
+msgid "Only where a rival is cheaper"
+msgstr "فقط جایی که رقیب ارزان‌تر است"
+
+msgid "No competitor links yet"
+msgstr "هنوز لینک رقیبی اضافه نشده"
+
+msgid "Open any product, find the \"Rival prices\" box, and paste the links of the same product on competitor sites. Prices are then checked automatically."
+msgstr "یک محصول را باز کنید، کادر «قیمت رقبا» را پیدا کنید و لینک همین محصول را در سایت رقبا در آن بگذارید. از آن به بعد قیمت‌ها خودکار بررسی می‌شوند."
+
+msgid "Product"
+msgstr "محصول"
+
+msgid "Your price"
+msgstr "قیمت شما"
+
+msgid "Best rival offer"
+msgstr "بهترین پیشنهاد رقیب"
+
+msgid "Difference"
+msgstr "اختلاف"
+
+msgid "All rivals"
+msgstr "همه رقبا"
+
+msgid "Last checked"
+msgstr "آخرین بررسی"
+
+msgid "Actions"
+msgstr "عملیات"
+
+#, php-format
+msgid "Check now: %s"
+msgstr "بررسی فوری: %s"
+
+msgid "(opens in a new tab)"
+msgstr "(در زبانه‌ای جدید باز می‌شود)"
+
+msgid "Never"
+msgstr "هرگز"
+
+msgid "Check now"
+msgstr "بررسی همین حالا"
+
+#, php-format
+msgid "Rival %s%% cheaper"
+msgstr "رقیب %s٪ ارزان‌تر"
+
+#, php-format
+msgid "Rival %s%% more expensive"
+msgstr "رقیب %s٪ گران‌تر"
+
+msgid "Same price"
+msgstr "قیمت برابر"
+
+msgid "not checked yet"
+msgstr "هنوز بررسی نشده"
+
+msgid "needs an exchange rate"
+msgstr "نرخ تبدیل لازم است"
+
+msgid "Choose a matching variation to compare prices."
+msgstr "برای مقایسه قیمت‌ها، متغیر متناظر محصول را انتخاب کنید."
+
+msgid "stock unknown"
+msgstr "موجودی نامشخص"
+
+msgid "no price found"
+msgstr "قیمتی پیدا نشد"
+
+msgid "variant not found"
+msgstr "مدل پیدا نشد"
+
+msgid "currency unknown"
+msgstr "واحد پول نامشخص"
+
+msgid "variant not confirmed"
+msgstr "مدل تأیید نشد"
+
+msgid "different currency"
+msgstr "ارز متفاوت"
+
+msgid "settings changed, waiting for a new check"
+msgstr "تنظیمات تغییر کرد، در انتظار بررسی دوباره"
+
+msgid "error"
+msgstr "خطا"
+
+#, php-format
+msgid "%s ago"
+msgstr "%s پیش"
+
+msgid "Check prices"
+msgstr "بررسی قیمت‌ها"
+
+msgid "Uses WP-Cron, which runs when someone visits your site. On quiet sites, set up a real server cron job for exact timing."
+msgstr "از WP-Cron استفاده می‌شود که با بازدید از سایت اجرا می‌شود. اگر سایت بازدید کمی دارد، برای زمان‌بندی دقیق یک کران‌جاب واقعی روی سرور تنظیم کنید."
+
+msgid "Availability"
+msgstr "موجودی"
+
+msgid "Compare and alert only when the rival confirms the item is in stock."
+msgstr "فقط وقتی رقیب موجود بودن کالا را تأیید می‌کند قیمت‌ها را مقایسه کن و هشدار بده."
+
+msgid "Email alerts"
+msgstr "هشدار ایمیلی"
+
+msgid "Email me when a competitor becomes cheaper than me"
+msgstr "وقتی رقیبی از من ارزان‌تر شد به من ایمیل بزن"
+
+msgid "Alert email address"
+msgstr "نشانی ایمیل هشدار"
+
+msgid "One email per check run, listing every product that changed. You are not emailed again until the price changes."
+msgstr "در هر نوبت بررسی فقط یک ایمیل با فهرست همه محصولات تغییرکرده فرستاده می‌شود. تا قیمت دوباره عوض نشود ایمیل تکراری نمی‌گیرید."
+
+msgid "Only when the competitor is cheaper by at least"
+msgstr "فقط وقتی رقیب دست‌کم این‌قدر ارزان‌تر است:"
+
+msgid "Pause between requests"
+msgstr "مکث بین درخواست‌ها"
+
+msgid "seconds"
+msgstr "ثانیه"
+
+msgid "A pause between pages keeps checks gentle on competitor sites and lowers the chance of being blocked."
+msgstr "مکث بین صفحه‌ها فشار کمتری به سایت رقبا می‌آورد و احتمال مسدود شدن را کم می‌کند."
+
+msgid "Keep price history for"
+msgstr "نگه‌داشتن تاریخچه قیمت به مدت"
+
+msgid "days"
+msgstr "روز"
+
+msgid "Exchange rates"
+msgstr "نرخ تبدیل ارز"
+
+#, php-format
+msgid "Rival prices in another currency are converted to your shop currency (%s) before comparing. Fill in only the currencies your competitors use; leave the rest empty."
+msgstr "قیمت رقبایی که با ارز دیگری می‌فروشند، پیش از مقایسه به واحد پول فروشگاه شما (%s) تبدیل می‌شود. فقط ارزهایی را که رقبایتان استفاده می‌کنند پر کنید و بقیه را خالی بگذارید."
+
+msgid "Rial and toman are converted automatically (1 toman = 10 rials)."
+msgstr "ریال و تومان خودکار به هم تبدیل می‌شوند (هر تومان = ۱۰ ریال)."
+
+#, php-format
+msgid "Official rates downloaded on %s."
+msgstr "نرخ‌های رسمی در %s دریافت شد."
+
+#, php-format
+msgid "Last saved on %s."
+msgstr "آخرین ذخیره: %s"
+
+msgid "Fill in today's official rates"
+msgstr "پر کردن با نرخ رسمی امروز"
+
+msgid "From the free open.er-api.com service. Only sent when you click."
+msgstr "از سرویس رایگان open.er-api.com. فقط وقتی کلیک کنید درخواست فرستاده می‌شود."
+
+msgid "Your shop uses the rial or toman. Official rates are far from the free-market rate, so enter the market rate for each currency yourself."
+msgstr "فروشگاه شما با ریال یا تومان کار می‌کند. نرخ رسمی با نرخ بازار آزاد فاصله زیادی دارد، پس نرخ بازار هر ارز را خودتان وارد کنید."
+
+msgid "Save exchange rates"
+msgstr "ذخیره نرخ‌های تبدیل"
+
+#, php-format
+msgid "The page answered with HTTP %d."
+msgstr "صفحه با کد HTTP %d پاسخ داد."
+
+msgid "The site may be blocking automatic checks."
+msgstr "ممکن است آن سایت بررسی خودکار را مسدود کرده باشد."
+
+#, php-format
+msgid "None of the %2$d offers on the page matches \"%1$s\". Check the variant text for this link."
+msgstr "هیچ‌کدام از %2$d پیشنهاد این صفحه با «%1$s» جور نیست. متن «مدل» این لینک را بررسی کنید."
+
+msgid "No price found on the page. The site does not publish price data that can be read automatically."
+msgstr "قیمتی در صفحه پیدا نشد. این سایت داده قیمتی که به‌صورت خودکار خوانده شود منتشر نمی‌کند."
+
+#, php-format
+msgid "The page sells in %1$s, but this link is set to %2$s, so the price is not compared. Choose %1$s (or Auto-detect) for this link, or use a page that sells in %2$s."
+msgstr "این صفحه به %1$s می‌فروشد، اما ارز این لینک %2$s انتخاب شده است؛ برای همین قیمت مقایسه نمی‌شود. برای این لینک %1$s (یا تشخیص خودکار) را انتخاب کنید، یا صفحه‌ای را بگذارید که به %2$s می‌فروشد."
+
+msgid "The page shows a price that cannot be real, so it was not used."
+msgstr "صفحه قیمتی نشان می‌دهد که نمی‌تواند واقعی باشد، پس استفاده نشد."
+
+#, php-format
+msgid "A price was found, but the page does not show that it belongs to \"%s\", so it is not compared. Clear the variant text if this page only sells one version."
+msgstr "قیمتی پیدا شد، اما صفحه نشان نمی‌دهد که مربوط به «%s» است، پس مقایسه نمی‌شود. اگر این صفحه فقط یک مدل می‌فروشد، خانه «مدل» را خالی کنید."
+
+#, php-format
+msgid "The page shows the price %s but does not say which currency it is in. Choose the currency for this link to compare it."
+msgstr "صفحه قیمت %s را نشان می‌دهد اما نمی‌گوید به چه واحد پولی است. برای مقایسه، واحد پول این لینک را انتخاب کنید."
+
+#, php-format
+msgid "This site sells in %1$s. Add a %1$s to %2$s exchange rate in Settings to compare it."
+msgstr "این سایت با %1$s می‌فروشد. برای مقایسه، نرخ تبدیل %1$s به %2$s را در تنظیمات وارد کنید."
+
+#, php-format
+msgid "- %1$s: your price %2$s, %3$s sells it for %4$s (%5$s)"
+msgstr "- %1$s: قیمت شما %2$s، %3$s آن را %4$s می‌فروشد (%5$s)"
+
+msgid "The alert email address in Settings is not valid."
+msgstr "نشانی ایمیل هشدار در تنظیمات معتبر نیست."
+
+msgid "These products are now cheaper at a competitor:"
+msgstr "این محصولات اکنون نزد یک رقیب ارزان‌ترند:"
+
+msgid "WordPress could not send the email."
+msgstr "وردپرس نتوانست ایمیل را بفرستد."
+
+msgid "US dollar"
+msgstr "دلار آمریکا"
+
+msgid "Euro"
+msgstr "یورو"
+
+msgid "British pound"
+msgstr "پوند انگلیس"
+
+msgid "Japanese yen"
+msgstr "ین ژاپن"
+
+msgid "Chinese yuan"
+msgstr "یوان چین"
+
+msgid "Swiss franc"
+msgstr "فرانک سوئیس"
+
+msgid "Canadian dollar"
+msgstr "دلار کانادا"
+
+msgid "Australian dollar"
+msgstr "دلار استرالیا"
+
+msgid "New Zealand dollar"
+msgstr "دلار نیوزیلند"
+
+msgid "Hong Kong dollar"
+msgstr "دلار هنگ‌کنگ"
+
+msgid "Singapore dollar"
+msgstr "دلار سنگاپور"
+
+msgid "South Korean won"
+msgstr "وون کره جنوبی"
+
+msgid "Indian rupee"
+msgstr "روپیه هند"
+
+msgid "Pakistani rupee"
+msgstr "روپیه پاکستان"
+
+msgid "Afghan afghani"
+msgstr "افغانی افغانستان"
+
+msgid "Iranian rial"
+msgstr "ریال ایران"
+
+msgid "Iranian toman"
+msgstr "تومان ایران"
+
+msgid "Iraqi dinar"
+msgstr "دینار عراق"
+
+msgid "UAE dirham"
+msgstr "درهم امارات"
+
+msgid "Saudi riyal"
+msgstr "ریال عربستان"
+
+msgid "Qatari riyal"
+msgstr "ریال قطر"
+
+msgid "Kuwaiti dinar"
+msgstr "دینار کویت"
+
+msgid "Bahraini dinar"
+msgstr "دینار بحرین"
+
+msgid "Omani rial"
+msgstr "ریال عمان"
+
+msgid "Turkish lira"
+msgstr "لیر ترکیه"
+
+msgid "Azerbaijani manat"
+msgstr "منات آذربایجان"
+
+msgid "Armenian dram"
+msgstr "درام ارمنستان"
+
+msgid "Georgian lari"
+msgstr "لاری گرجستان"
+
+msgid "Russian ruble"
+msgstr "روبل روسیه"
+
+msgid "Ukrainian hryvnia"
+msgstr "گریونا اوکراین"
+
+msgid "Israeli shekel"
+msgstr "شکل اسرائیل"
+
+msgid "Egyptian pound"
+msgstr "پوند مصر"
+
+msgid "Swedish krona"
+msgstr "کرون سوئد"
+
+msgid "Norwegian krone"
+msgstr "کرون نروژ"
+
+msgid "Danish krone"
+msgstr "کرون دانمارک"
+
+msgid "Polish zloty"
+msgstr "زلوتی لهستان"
+
+msgid "Czech koruna"
+msgstr "کرون چک"
+
+msgid "Hungarian forint"
+msgstr "فورینت مجارستان"
+
+msgid "Malaysian ringgit"
+msgstr "رینگیت مالزی"
+
+msgid "Thai baht"
+msgstr "بات تایلند"
+
+msgid "Indonesian rupiah"
+msgstr "روپیه اندونزی"
+
+msgid "Philippine peso"
+msgstr "پزو فیلیپین"
+
+msgid "Brazilian real"
+msgstr "رئال برزیل"
+
+msgid "Mexican peso"
+msgstr "پزو مکزیک"
+
+msgid "South African rand"
+msgstr "راند آفریقای جنوبی"
+
+msgid "The exchange-rate service returned no rates."
+msgstr "سرویس نرخ ارز هیچ نرخی برنگرداند."
+
+msgid "Automatic rates are official rates, which are far from the free-market rate for the rial and toman. Enter your rates by hand."
+msgstr "نرخ‌های خودکار نرخ رسمی هستند که برای ریال و تومان با نرخ بازار آزاد فاصله زیادی دارند. نرخ‌ها را دستی وارد کنید."
+
+#, php-format
+msgid "The exchange-rate service does not know your shop currency (%s). Enter rates by hand."
+msgstr "سرویس نرخ ارز واحد پول فروشگاه شما (%s) را نمی‌شناسد. نرخ‌ها را دستی وارد کنید."
+
+msgid "Rival prices"
+msgstr "قیمت رقبا"
+
+msgid "Paste the link of this same product on competitor sites. The price is read from the page's product data (the same data Google uses), so most shops work without any setup."
+msgstr "لینک همین محصول در سایت رقبا را اینجا بگذارید. قیمت از داده‌های محصولِ صفحه خوانده می‌شود (همان داده‌ای که گوگل استفاده می‌کند)، پس بیشتر فروشگاه‌ها بدون هیچ تنظیمی کار می‌کنند."
+
+msgid "Competitor product link"
+msgstr "لینک محصول رقیب"
+
+msgid "Name (optional)"
+msgstr "نام (اختیاری)"
+
+msgid "Variant (optional)"
+msgstr "مدل (اختیاری)"
+
+msgid "Currency"
+msgstr "واحد پول"
+
+msgid "Price × "
+msgstr "قیمت × "
+
+msgid "Only needed when the competitor page lists several versions of the product. Type words that describe the right one, for example: 256GB black (each word must appear as a whole word), or choose Exact SKU / barcode / MPN and type its code. Leave empty to use the first product on the page."
+msgstr "فقط وقتی لازم است که صفحه رقیب چند نسخه از محصول دارد. کلمه‌هایی بنویسید که نسخه درست را مشخص می‌کنند، مثلاً: 256GB مشکی (هر کلمه باید به‌صورت یک کلمه کامل دیده شود)، یا «کد دقیق» را انتخاب کنید و کد آن را بنویسید. اگر خالی بماند، اولین محصول صفحه استفاده می‌شود."
+
+msgid "Which currency this site sells in. Auto-detect reads it from the page; if the page does not say, the link is not compared until you choose one here."
+msgstr "این سایت با چه واحد پولی می‌فروشد. «تشخیص خودکار» آن را از صفحه می‌خواند؛ اگر صفحه چیزی نگوید، تا وقتی واحد پول را اینجا انتخاب نکنید این لینک مقایسه نمی‌شود."
+
+msgid "The competitor price is multiplied by this number before comparing, for example 1.1 if the site shows prices without a 10% tax. Leave it at 1 in most cases."
+msgstr "قیمت رقیب پیش از مقایسه در این عدد ضرب می‌شود؛ مثلاً 1.1 اگر آن سایت قیمت را بدون ۱۰٪ مالیات نشان می‌دهد. در بیشتر موارد آن را 1 بگذارید."
+
+msgid "+ Add competitor"
+msgstr "+ افزودن رقیب"
+
+msgid "Use \"Test\" to see what is read from a link before you save."
+msgstr "پیش از ذخیره، با «آزمایش» ببینید از هر لینک چه چیزی خوانده می‌شود."
+
+msgid "Prices by market"
+msgstr "قیمت‌ها به تفکیک بازار"
+
+msgid "Rivals are grouped by the currency they sell in and compared in that currency. Set your own price for each foreign market; without it, your shop price is converted with your exchange rates (≈)."
+msgstr "رقبا بر اساس واحد پولی که با آن می‌فروشند گروه‌بندی و در همان واحد پول مقایسه می‌شوند. برای هر بازار خارجی قیمت خودتان را وارد کنید؛ در غیر این صورت قیمت فروشگاه با نرخ تبدیل شما محاسبه می‌شود (≈)."
+
+msgid "Save the product first if you changed the links."
+msgstr "اگر لینک‌ها را تغییر داده‌اید، اول محصول را به‌روزرسانی کنید."
+
+msgid "Your price:"
+msgstr "قیمت شما:"
+
+msgid "shop price"
+msgstr "قیمت فروشگاه"
+
+#, php-format
+msgid "Your price in %s:"
+msgstr "قیمت شما به %s:"
+
+msgid "(empty: converted from your shop price)"
+msgstr "(خالی: از قیمت فروشگاه تبدیل شده)"
+
+msgid "(set a price or an exchange rate to compare)"
+msgstr "(برای مقایسه، قیمت یا نرخ تبدیل وارد کنید)"
+
+msgid "The link settings were changed. The price is read again at the next check."
+msgstr "تنظیمات این لینک تغییر کرد. قیمت در بررسی بعدی دوباره خوانده می‌شود."
+
+#, php-format
+msgid "Help: %s"
+msgstr "راهنما: %s"
+
+msgid "Your variation"
+msgstr "متغیر محصول شما"
+
+msgid "Auto-match SKU or barcode"
+msgstr "تطبیق خودکار شناسه کالا یا بارکد"
+
+msgid "Unavailable"
+msgstr "غیرقابل دسترس"
+
+msgid "Match the variant by"
+msgstr "روش تطبیق نسخه"
+
+msgid "Words in the name"
+msgstr "کلمه‌های نام محصول"
+
+msgid "Exact SKU / barcode / MPN"
+msgstr "کد دقیق (SKU / بارکد / MPN)"
+
+msgid "Auto-detect"
+msgstr "تشخیص خودکار"
+
+msgid "Test"
+msgstr "آزمایش"
+
+msgid "Price history"
+msgstr "تاریخچه قیمت"
+
+msgid "Check the public URLs and your selected variations. Use a different variant hint for each watch of the same URL."
+msgstr "نشانی‌های عمومی و متغیرهای انتخابی را بررسی کنید. برای هر بار ردیابی یک نشانی، مدل متفاوتی وارد کنید."
+
+#, php-format
+msgid "The page could not be read: %s. If this keeps happening, open Tools → Site Health: your server may not be able to reach its own address (the \"loopback request\" test)."
+msgstr "صفحه خوانده نشد: %s. اگر این مشکل تکرار شد، ابزارها ← سلامت سایت را باز کنید: شاید سرور شما نتواند به نشانی خودش وصل شود (آزمون «درخواست loopback»)."
+
+#, php-format
+msgid "The page answered with HTTP %d. A firewall or security plugin on your site may be blocking automatic requests; if so, search engines may be blocked too. Check its settings or the page in a private browser window."
+msgstr "صفحه با کد HTTP %d پاسخ داد. شاید دیوار آتش یا افزونه امنیتی سایت شما درخواست‌های خودکار را مسدود می‌کند؛ اگر چنین باشد، شاید موتورهای جستجو هم مسدود شوند. تنظیمات آن را بررسی کنید یا صفحه را در پنجره ناشناس مرورگر باز کنید."
+
+#, php-format
+msgid "The page answered with HTTP %d, so visitors and search engines may not see it either."
+msgstr "صفحه با کد HTTP %d پاسخ داد، پس شاید بازدیدکنندگان و موتورهای جستجو هم آن را نبینند."
+
+msgid "Both the product name and SKU differ from WooCommerce. Verify the product before comparing prices."
+msgstr "نام و شناسه محصول هر دو با ووکامرس متفاوت‌اند. پیش از مقایسه قیمت‌ها، محصول را بررسی کنید."
+
+msgid "No product data found on the page. Search engines and price-comparison sites cannot read the price. A maintenance or \"coming soon\" page, or a theme that removes WooCommerce's product data, can cause this."
+msgstr "داده محصول در صفحه پیدا نشد. موتورهای جستجو و سایت‌های مقایسه قیمت نمی‌توانند قیمت را بخوانند. صفحه «در دست تعمیر» یا «به‌زودی»، یا قالبی که داده محصول ووکامرس را حذف می‌کند، می‌تواند علت این باشد."
+
+msgid "The page describes the product, but its product data has no price."
+msgstr "صفحه محصول را معرفی می‌کند، اما داده محصول قیمت ندارد."
+
+#, php-format
+msgid "The product data has a price but no currency (it should say %s)."
+msgstr "داده محصول قیمت دارد اما واحد پول ندارد (باید %s باشد)."
+
+#, php-format
+msgid "The product data says the currency is %1$s, but the page shows the price in %2$s. Sites that read the data may show a price 10 times too high or too low."
+msgstr "در داده محصول واحد پول %1$s است، اما صفحه قیمت را به %2$s نشان می‌دهد. سایت‌هایی که این داده را می‌خوانند ممکن است قیمت را ۱۰ برابر بیشتر یا کمتر نشان دهند."
+
+msgid "none"
+msgstr "هیچ"
+
+#, php-format
+msgid "The product data says %1$s, but your shop sells in %2$s."
+msgstr "در داده محصول %1$s آمده، اما فروشگاه شما به %2$s می‌فروشد."
+
+#, php-format
+msgid "The product data says %1$s, but the price in WooCommerce is %2$s. A page cache or an SEO plugin may be showing an old price."
+msgstr "در داده محصول %1$s آمده، اما قیمت در ووکامرس %2$s است. شاید کش صفحه یا افزونه سئو قیمت قدیمی را نشان می‌دهد."
+
+#, php-format
+msgid "The page publishes this product more than once, with %d different prices. Often a theme or SEO plugin adds a second copy of the product data."
+msgstr "صفحه این محصول را بیش از یک بار و با %d قیمت متفاوت منتشر می‌کند. معمولاً قالب یا افزونه سئو یک نسخه دوم از داده محصول اضافه می‌کند."
+
+msgid "The product data says \"in stock\", but the product is out of stock in WooCommerce."
+msgstr "در داده محصول «موجود» آمده، اما محصول در ووکامرس ناموجود است."
+
+msgid "The product data says \"out of stock\", but the product is in stock in WooCommerce."
+msgstr "در داده محصول «ناموجود» آمده، اما محصول در ووکامرس موجود است."
+
+#, php-format
+msgid "%d block(s) of structured data on the page are not valid JSON, so most sites that read structured data will ignore them."
+msgstr "%d بخش از داده ساختاریافته صفحه JSON معتبر نیست، پس بیشتر سایت‌هایی که داده ساختاریافته می‌خوانند آن را نادیده می‌گیرند."
+
+msgid "The price is only in meta tags or microdata. JSON-LD product data is read by more sites."
+msgstr "قیمت فقط در تگ‌های متا یا میکرودیتا است. داده محصول JSON-LD را سایت‌های بیشتری می‌خوانند."
+
+msgid "The product data does not say whether the product is in stock."
+msgstr "داده محصول نمی‌گوید محصول موجود است یا نه."
+
+msgid "The product data has no SKU, barcode (GTIN) or MPN. Price-comparison sites use these to match the same product across shops."
+msgstr "داده محصول کد SKU، بارکد (GTIN) یا MPN ندارد. سایت‌های مقایسه قیمت با این کدها همان محصول را در فروشگاه‌های مختلف پیدا می‌کنند."
+
+msgid "Reads your own product pages the way search engines and price-comparison sites do, and lists product data that is missing or does not match your shop: price, currency, stock and product codes. Only pages of this site are read."
+msgstr "صفحه‌های محصول سایت خودتان را همان‌طور می‌خواند که موتورهای جستجو و سایت‌های مقایسه قیمت می‌خوانند، و داده‌هایی را که جا افتاده یا با فروشگاه شما نمی‌خواند فهرست می‌کند: قیمت، واحد پول، موجودی و کد محصول. فقط صفحه‌های همین سایت خوانده می‌شوند."
+
+msgid "Your store is in \"Coming soon\" mode. Visitors and search engines see the coming-soon page instead of your products, so the check will find no product data."
+msgstr "فروشگاه شما در حالت «به‌زودی» است. بازدیدکنندگان و موتورهای جستجو به‌جای محصولات، صفحه «به‌زودی» را می‌بینند، پس بررسی هیچ داده محصولی پیدا نمی‌کند."
+
+#, php-format
+msgid "Last full check: %s"
+msgstr "آخرین بررسی کامل: %s"
+
+msgid "The last full check was stopped before the end."
+msgstr "آخرین بررسی کامل پیش از پایان متوقف شد."
+
+msgid "Not checked yet."
+msgstr "هنوز بررسی نشده."
+
+msgid "Check my product pages"
+msgstr "بررسی صفحه‌های محصول من"
+
+msgid "Stop"
+msgstr "توقف"
+
+#, php-format
+msgid "Needs attention (%d)"
+msgstr "نیاز به رسیدگی (%d)"
+
+#, php-format
+msgid "Problems (%d)"
+msgstr "مشکل‌ها (%d)"
+
+#, php-format
+msgid "Warnings (%d)"
+msgstr "هشدارها (%d)"
+
+#, php-format
+msgid "All checked (%d)"
+msgstr "همه بررسی‌شده‌ها (%d)"
+
+msgid "Nothing to show here."
+msgstr "چیزی برای نمایش نیست."
+
+msgid "Result"
+msgstr "نتیجه"
+
+msgid "What was found"
+msgstr "آنچه پیدا شد"
+
+msgid "View page"
+msgstr "دیدن صفحه"
+
+msgid "Price, currency and stock in the product data match your shop."
+msgstr "قیمت، واحد پول و موجودی در داده محصول با فروشگاه شما یکی است."
+
+#, php-format
+msgid "Read: %1$s (from %2$s)"
+msgstr "خوانده‌شده: %1$s (از %2$s)"
+
+msgid "Check again"
+msgstr "بررسی دوباره"
+
+msgid "Problem"
+msgstr "مشکل"
+
+msgid "Warning"
+msgstr "هشدار"
+
+msgid "OK"
+msgstr "درست"
+
+msgid "Twice a day"
+msgstr "روزی دو بار"
+
+msgid "Once a day"
+msgstr "روزی یک بار"
+
+msgid "Once a week"
+msgstr "هفته‌ای یک بار"
+
+msgid "Only when I click \"Check now\""
+msgstr "فقط وقتی «بررسی همین حالا» را بزنم"
+
+#, php-format
+msgid "\"%1$s\" is not a valid email address. Alerts still go to %2$s."
+msgstr "«%1$s» نشانی ایمیل درستی نیست. هشدارها همچنان به %2$s فرستاده می‌شوند."
+
+msgid "Rival Price Watch needs WooCommerce to be installed and active."
+msgstr "افزونه ردیاب قیمت رقبا به ووکامرس نصب‌شده و فعال نیاز دارد."
+
+#, php-format
+msgid "Checked %d competitor link."
+msgid_plural "Checked %d competitor links."
+msgstr[0] "تعداد %d لینک رقیب بررسی شد."
+
+#, php-format
+msgid "%d more is being checked in the background; refresh in a minute."
+msgid_plural "%d more are being checked in the background; refresh in a minute."
+msgstr[0] "%d لینک دیگر در پس‌زمینه بررسی می‌شود؛ یک دقیقه دیگر صفحه را تازه کنید."
+
+#, php-format
+msgid "Rival Price Watch: a competitor is cheaper on %d product"
+msgid_plural "Rival Price Watch: competitors are cheaper on %d products"
+msgstr[0] "ردیاب قیمت رقبا: رقبا در %d محصول ارزان‌ترند"

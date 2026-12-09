@@ -1,0 +1,19 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Build output and local files
+*.zip
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+
+# graphify map and Claude Code project settings (local only)
+graphify-out/
+.claude/
+
+# graphify AI-agent settings (local only)
+.agents/
+.codex/
+AGENTS.md
+CLAUDE.md
